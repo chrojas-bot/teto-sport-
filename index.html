@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Encuentra tu próximo reto en Teto Sport: tenis, ropa y accesorios deportivos con envíos a toda Colombia.">
+  <meta name="theme-color" content="#0f172a">
+  <title>Teto Sport | Equípate para superar tus límites</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <div class="announcement">
+    <p>Envío gratis en compras superiores a <strong>$150.000</strong> · Despachamos a toda Colombia</p>
+  </div>
+
+  <header class="site-header">
+    <div class="header-inner container">
+      <a class="brand" href="#inicio" aria-label="Teto Sport, ir al inicio">
+        <span class="brand-name">TETO <span>SPORT</span></span>
+        <span class="brand-caption">EQUÍPATE. SUPERA. REPITE.</span>
+      </a>
+
+      <button class="menu-toggle icon-button" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="primary-navigation">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#categorias">Categorías</a>
+        <a href="#destacados">Destacados</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="cart-wrap">
+        <button class="cart-button icon-button" type="button" aria-label="Abrir carrito, 0 productos" aria-expanded="false" aria-controls="cart-panel">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.1a2 2 0 0 0 2 1.6h8.5a2 2 0 0 0 1.9-1.4L21 8H6"/><circle cx="10" cy="20" r="1"/><circle cx="18" cy="20" r="1"/></svg>
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+        <div class="cart-panel" id="cart-panel" hidden>
+          <div class="cart-panel-heading">
+            <h2>Tu carrito</h2>
+            <span class="cart-item-label">0 productos</span>
+          </div>
+          <ul class="cart-items"></ul>
+          <p class="cart-empty">Tu carrito está esperando su primer favorito.</p>
+          <div class="cart-total" hidden><span>Subtotal</span><strong>$0</strong></div>
+          <a class="button button-primary cart-continue" href="#destacados">Explorar productos</a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Hero principal -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-content container">
+        <p class="eyebrow hero-eyebrow"><span></span> TU PRÓXIMO NIVEL EMPIEZA AQUÍ</p>
+        <h1 id="hero-title">SUPERA TUS LÍMITES.<br><span>EQUÍPATE PARA MÁS.</span></h1>
+        <p class="hero-copy">Encuentra el impulso que necesitas en cada entrenamiento, cada kilómetro y cada partido.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#destacados">Ver catálogo <span aria-hidden="true">→</span></a>
+          <a class="button button-outline" href="#ofertas">Ofertas de temporada</a>
+        </div>
+        <div class="hero-note"><span class="hero-note-line"></span> RENDIMIENTO QUE SE SIENTE</div>
+      </div>
+      <a class="hero-scroll" href="#beneficios" aria-label="Desplazarse a beneficios">
+        <span>DESCUBRE TETO</span><span class="scroll-line"></span>
+      </a>
+    </section>
+
+    <!-- Beneficios de compra -->
+    <section class="benefits" id="beneficios" aria-label="Beneficios de comprar en Teto Sport">
+      <div class="benefits-grid container">
+        <article class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h11v12H3zM14 10h4l3 3v5h-7z"/><circle cx="7.5" cy="19" r="1.5"/><circle cx="17.5" cy="19" r="1.5"/></svg></span>
+          <div><h2>Envío gratis</h2><p>En compras desde $150.000</p></div>
+        </article>
+        <article class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.7 9a7 7 0 0 1 11.6-2L20 12M4 12l2.7 5a7 7 0 0 0 11.6-2"/></svg></span>
+          <div><h2>Cambios fáciles</h2><p>Te acompañamos en el proceso</p></div>
+        </article>
+        <article class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M7 15h3"/></svg></span>
+          <div><h2>Pagos seguros</h2><p>Compra con tranquilidad</p></div>
+        </article>
+        <article class="benefit-item">
+          <span class="benefit-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m12 3 2.4 2.1 3.2-.2.9 3.1 2.5 2-1.2 3 1.2 3-2.5 2-.9 3.1-3.2-.2L12 21l-2.4-2.1-3.2.2-.9-3.1-2.5-2 1.2-3-1.2-3 2.5-2 .9-3.1 3.2.2z"/><path d="m9 12 2 2 4-4"/></svg></span>
+          <div><h2>Calidad garantizada</h2><p>Hecho para acompañarte</p></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Categorías -->
+    <section class="section categories-section" id="categorias" aria-labelledby="categories-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">ENCUENTRA TU CANCHA</p><h2 id="categories-title">¿A qué le damos hoy?</h2></div>
+          <p class="section-intro">Lo que necesitas para moverte a tu manera, reunido en un solo lugar.</p>
+        </div>
+        <div class="category-grid">
+          <a class="category-card category-running" href="#destacados" aria-label="Explorar Running y Atletismo">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Atleta corriendo por una ruta al aire libre" loading="lazy">
+            <span class="category-number">01 / MOVIMIENTO</span><span class="category-name">Running <span>&amp; Atletismo</span></span><span class="category-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="category-card category-gym" href="#destacados" aria-label="Explorar Gimnasio y CrossFit">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Equipo de entrenamiento en un gimnasio" loading="lazy">
+            <span class="category-number">02 / FUERZA</span><span class="category-name">Gimnasio <span>&amp; CrossFit</span></span><span class="category-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="category-card category-football" href="#destacados" aria-label="Explorar fútbol">
+            <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Balón de fútbol sobre una cancha verde" loading="lazy">
+            <span class="category-number">03 / JUEGO</span><span class="category-name">Fútbol</span><span class="category-arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="category-card category-accessories" href="#destacados" aria-label="Explorar accesorios deportivos">
+            <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Deportista preparándose para entrenar" loading="lazy">
+            <span class="category-number">04 / COMPLEMENTOS</span><span class="category-name">Accesorios <span>deportivos</span></span><span class="category-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Productos destacados -->
+    <section class="section products-section" id="destacados" aria-labelledby="products-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">SELECCIÓN TETO</p><h2 id="products-title">Favoritos para moverte</h2></div>
+          <a class="text-link" href="#categorias">Ver categorías <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <span class="product-tag">NUEVO</span>
+              <img src="imagenes/WhatsApp%20Image%202026-11-26%20at%209.46.54%20AM.jpeg" alt="Tenis de running azul y lima para entrenamiento" loading="lazy">
+              <button class="quick-add" type="button" data-product="Tenis Running Pulse" data-price="249900" aria-label="Agregar Tenis Running Pulse al carrito">+</button>
+            </div>
+            <div class="product-info"><p class="product-category">RUNNING</p><h3>Tenis Running Pulse</h3><div class="product-bottom"><strong>$249.900</strong><button class="add-to-cart" type="button" data-product="Tenis Running Pulse" data-price="249900">Agregar al carrito <span aria-hidden="true">+</span></button></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <span class="product-tag product-tag-sale">-20%</span>
+              <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Camiseta deportiva ligera para entrenar" loading="lazy">
+              <button class="quick-add" type="button" data-product="Camiseta Dry-Fit Core" data-price="79900" aria-label="Agregar Camiseta Dry-Fit Core al carrito">+</button>
+            </div>
+            <div class="product-info"><p class="product-category">ENTRENAMIENTO</p><h3>Camiseta Dry-Fit Core</h3><div class="product-bottom"><strong>$79.900</strong><button class="add-to-cart" type="button" data-product="Camiseta Dry-Fit Core" data-price="79900">Agregar al carrito <span aria-hidden="true">+</span></button></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <span class="product-tag">TOP VENTAS</span>
+              <img src="https://images.unsplash.com/photo-1622560480654-d96214fdc887?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Maleta deportiva negra lista para llevar al gimnasio" loading="lazy">
+              <button class="quick-add" type="button" data-product="Maleta Sport Move" data-price="139900" aria-label="Agregar Maleta Sport Move al carrito">+</button>
+            </div>
+            <div class="product-info"><p class="product-category">ACCESORIOS</p><h3>Maleta Sport Move</h3><div class="product-bottom"><strong>$139.900</strong><button class="add-to-cart" type="button" data-product="Maleta Sport Move" data-price="139900">Agregar al carrito <span aria-hidden="true">+</span></button></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <span class="product-tag">ENTRENA EN CASA</span>
+              <img src="https://images.unsplash.com/photo-1598289431512-b97b0917affc?auto=format&amp;fit=crop&amp;w=800&amp;q=85" alt="Pesas y equipo compacto para entrenamiento funcional" loading="lazy">
+              <button class="quick-add" type="button" data-product="Kit Funcional Pro" data-price="119900" aria-label="Agregar Kit Funcional Pro al carrito">+</button>
+            </div>
+            <div class="product-info"><p class="product-category">FUNCIONAL</p><h3>Kit Funcional Pro</h3><div class="product-bottom"><strong>$119.900</strong><button class="add-to-cart" type="button" data-product="Kit Funcional Pro" data-price="119900">Agregar al carrito <span aria-hidden="true">+</span></button></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Promoción -->
+    <section class="promo-section" id="ofertas" aria-labelledby="promo-title">
+      <div class="promo-inner container">
+        <div class="promo-copy">
+          <p class="eyebrow">MÁS FUERZA. MEJOR PRECIO.</p>
+          <h2 id="promo-title">ENTRENA A OTRO NIVEL.<br><span>AHORRA EN EL CAMINO.</span></h2>
+          <p>Encuentra precios especiales en productos seleccionados para entrenamiento funcional.</p>
+          <a class="button button-light" href="#destacados">Descubrir productos <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="promo-stamp" aria-label="Hasta 25 por ciento de descuento"><span>HASTA</span><strong>25<small>%</small></strong><span>OFF</span></div>
+        <div class="promo-texture" aria-hidden="true">TETO</div>
+      </div>
+    </section>
+
+    <!-- Opiniones -->
+    <section class="section testimonials-section" aria-labelledby="testimonials-title">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">LA COMUNIDAD TETO</p><h2 id="testimonials-title">Se siente en cada paso</h2></div>
+          <p class="section-intro">Historias de quienes ya encontraron su próximo impulso.</p>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Los tenis son comodísimos y el pedido llegó antes de lo que esperaba. Ya son mis favoritos para correr.”</blockquote>
+            <div class="reviewer"><span class="reviewer-avatar">LM</span><div><strong>Laura M.</strong><span>Runner · Bogotá</span></div><span class="verified">COMPRA VERIFICADA</span></div>
+          </article>
+          <article class="testimonial-card testimonial-featured">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Buena calidad, buenos precios y una atención muy amable. Me ayudaron a elegir la talla perfecta.”</blockquote>
+            <div class="reviewer"><span class="reviewer-avatar">DS</span><div><strong>David S.</strong><span>Entrenamiento · Medellín</span></div><span class="verified">COMPRA VERIFICADA</span></div>
+          </article>
+          <article class="testimonial-card">
+            <div class="stars" aria-label="5 de 5 estrellas">★★★★★</div>
+            <blockquote>“Compré los guayos para mi hijo y le encantaron. El proceso fue fácil y el envío llegó muy rápido.”</blockquote>
+            <div class="reviewer"><span class="reviewer-avatar">CP</span><div><strong>Camila P.</strong><span>Fútbol · Cali</span></div><span class="verified">COMPRA VERIFICADA</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Suscripción al boletín -->
+    <section class="newsletter-section" aria-labelledby="newsletter-title">
+      <div class="newsletter-inner container">
+        <div><p class="eyebrow">UNA BUENA JUGADA PARA TU INBOX</p><h2 id="newsletter-title">Tu próximo descuento<br>empieza aquí.</h2><p>Suscríbete y recibe novedades, lanzamientos y ofertas especiales.</p></div>
+        <form class="newsletter-form">
+          <label class="sr-only" for="newsletter-email">Tu correo electrónico</label>
+          <div class="newsletter-field"><input id="newsletter-email" name="email" type="email" placeholder="Tu correo electrónico" autocomplete="email" required><button class="button button-primary" type="submit">Quiero suscribirme <span aria-hidden="true">→</span></button></div>
+          <p class="form-message" aria-live="polite">Al suscribirte aceptas recibir novedades de Teto Sport. Puedes cancelar cuando quieras.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="contacto">
+    <div class="footer-main container">
+      <div class="footer-brand">
+        <a class="brand brand-footer" href="#inicio" aria-label="Teto Sport, ir al inicio"><span class="brand-name">TETO <span>SPORT</span></span><span class="brand-caption">EQUÍPATE. SUPERA. REPITE.</span></a>
+        <p>Todo lo que necesitas para vivir el deporte a tu manera. Vamos contigo en cada reto.</p>
+        <div class="social-links" aria-label="Redes sociales">
+          <a href="https://www.instagram.com/" aria-label="Instagram de Teto Sport" target="_blank" rel="noopener noreferrer">IG</a>
+          <a href="https://www.facebook.com/" aria-label="Facebook de Teto Sport" target="_blank" rel="noopener noreferrer">FB</a>
+          <a href="https://www.tiktok.com/" aria-label="TikTok de Teto Sport" target="_blank" rel="noopener noreferrer">TK</a>
+        </div>
+      </div>
+      <div class="footer-column"><h2>Explora</h2><a href="#categorias">Categorías</a><a href="#destacados">Productos destacados</a><a href="#ofertas">Ofertas</a><a href="#beneficios">Envíos y cambios</a></div>
+      <div class="footer-column"><h2>Información</h2><a href="#contacto">Política de privacidad</a><a href="#contacto">Términos y condiciones</a><a href="#contacto">Política de cambios</a><a href="#contacto">Preguntas frecuentes</a></div>
+      <div class="footer-column footer-contact"><h2>Hablemos</h2><p>Colombia</p><a href="https://wa.me/573001234567" target="_blank" rel="noopener noreferrer">WhatsApp: +57 300 123 4567</a><a href="mailto:hola@tetosport.co">hola@tetosport.co</a><span>Lunes a sábado · 9:00 a. m. – 6:00 p. m.</span></div>
+    </div>
+    <div class="footer-bottom container"><p>© <span id="current-year">2026</span> Teto Sport. Todos los derechos reservados.</p><p>Hecho para quienes nunca dejan de moverse.</p></div>
+  </footer>
+
+  <div class="toast-message" role="status" aria-live="polite"></div>
+</body>
+</html>
